@@ -1,0 +1,6 @@
+{
+  "name": "Lutin Connect",
+  "description": "Discutez avec LUMI, un lutin magique du village de Noël, par écrit ou à la voix via Ollama local, une API compatible OpenAI ou le mode démonstration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

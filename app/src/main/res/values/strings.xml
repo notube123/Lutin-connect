@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Lutin Connect</string>
+    <string name="app_tagline">Le compagnon magique de l’atelier du Père Noël</string>
+    <string name="cd_lumi_avatar">Portrait illustré de LUMI le lutin</string>
+    <string name="cd_lutin_crest">Emblème doré de Lutin Connect</string>
+    <string name="cd_village_hero">Village enneigé du Père Noël illuminé sous les aurores boréales</string>
+    <string name="cd_atelier_banner">Intérieur chaleureux de l’atelier des lutins</string>
+    <string name="cd_back">Retour</string>
+    <string name="cd_settings">Ouvrir les paramètres</string>
+    <string name="cd_fullscreen">Basculer en mode plein écran</string>
+    <string name="cd_mic_start">Parler à LUMI avec le microphone</string>
+    <string name="cd_mic_stop">Arrêter l’écoute</string>
+    <string name="cd_send">Envoyer le message</string>
+    <string name="cd_mute">Couper ou activer la voix de LUMI</string>
+    <string name="cd_new_chat">Nouvelle conversation</string>
+    <string name="cd_delete_chat">Supprimer la conversation</string>
+    <string name="cd_toggle_key">Afficher ou masquer la clé API</string>
+</resources>
