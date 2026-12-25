@@ -24,12 +24,24 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Vérifier les fichiers
+      - name: Générer le certificat Android Debug
         run: |
-          echo "Contenu du projet :"
-          ls -la
-          echo "Wrapper Gradle :"
-          ls -la gradle/wrapper
+          keytool -genkeypair \
+            -v \
+            -keystore debug.keystore \
+            -storepass android \
+            -alias androiddebugkey \
+            -keypass android \
+            -keyalg RSA \
+            -keysize 2048 \
+            -validity 10000 \
+            -dname "CN=Android Debug,O=Android,C=US"
+
+      - name: Vérifier le certificat
+        run: |
+          ls -l debug.keystore
+          keytool -list -keystore debug.keystore \
+            -storepass android
 
       - name: Compiler Lutin Connect
         run: |
@@ -38,7 +50,7 @@ jobs:
 
       - name: Vérifier l'APK
         run: |
-          ls -lah app/build/outputs/apk/debug/
+          find app/build/outputs/apk/debug -name "*.apk"
           test -n "$(find app/build/outputs/apk/debug -name '*.apk')"
 
       - name: Récupérer l'APK
